@@ -1,9 +1,12 @@
 // بيانات المحتوى المخصص للغتين (حيث المحتوى العربي أكبر وأكثر تفصيلاً)
+const _companyAr = typeof COMPANY_NAME_AR !== 'undefined' ? COMPANY_NAME_AR : 'وايز بيلارز بارتنرز';
+const _companyEn = typeof COMPANY_NAME_EN !== 'undefined' ? COMPANY_NAME_EN : 'Wise Pillars Partners';
+
 const langData = {
     ar: {
         dir: "rtl",
         langBtn: "English",
-        heroTitle: "مرحباً بكم في Pillar Wise",
+        heroTitle: `مرحباً بكم في ${_companyAr}`,
         heroDesc: "شركة متخصصة في المحاسبة والاستشارات المهنية، تقدم خدمات عالية الجودة في المحاسبة، والضرائب، والمراجعة، والاستشارات، بما يساعد الشركات على إدارة أعمالها بكفاءة وتحقيق النمو بثقة.",
         heroCta: "اكتشف خدماتنا",
         navHome: "الرئيسية",
@@ -11,7 +14,7 @@ const langData = {
         navServices: "خدماتنا",
         navContact: "اتصل بنا",
         aboutTitle: "من نحن",
-        aboutText: `<p>Pillar Wise هي شركة متخصصة في المحاسبة والمراجعة، والاستشارات المالية والضريبية تقدم حلولاً مهنية متكاملة تلبي احتياجات الشركات والمؤسسات في مختلف القطاعات، مع الالتزام بأعلى معايير الجودة والاحترافية.</p>
+        aboutText: `<p>${_companyAr} هي شركة متخصصة في المحاسبة والمراجعة، والاستشارات المالية والضريبية تقدم حلولاً مهنية متكاملة تلبي احتياجات الشركات والمؤسسات في مختلف القطاعات، مع الالتزام بأعلى معايير الجودة والاحترافية.</p>
                     <p>يقع مقر الشركة في جمهورية مصر العربية، وتمتد خدماتها لتشمل دعم العملاء الذين يزاولون أعمالهم داخل المملكة العربية السعودية، من خلال تقديم الاستشارات المتخصصة ومساعدتهم على الامتثال للأنظمة واللوائح التنظيمية وإدارة أعمالهم بكفاءة.</p>
                     <p class="extra-arabic">نعتمد على فريق من الخبراء ذوي الكفاءة العالية والخبرة العملية، يجمع بين المعرفة الفنية والفهم العميق لبيئة الأعمال، مما يمكننا من تقديم حلول عملية ومبتكرة مصممة خصيصاً لتلبية احتياجات كل عميل.</p>`,
         servicesTitle: "خدماتنا المهنية",
@@ -26,8 +29,8 @@ const langData = {
     en: {
         dir: "ltr",
         langBtn: "العربية",
-        heroTitle: "Welcome to Wise Pillar",
-        heroDesc: "Wise Pillar is a specialized accounting and professional consulting firm providing high-quality services in accounting, taxation, auditing, and business advisory.",
+        heroTitle: `Welcome to ${_companyEn}`,
+        heroDesc: `${_companyEn} is a specialized accounting and professional consulting firm providing high-quality services in accounting, taxation, auditing, and business advisory.`,
         heroCta: "Our Services",
         navHome: "Home",
         navAbout: "About Us",
@@ -35,7 +38,7 @@ const langData = {
         navContact: "Contact Us",
         aboutTitle: "About Us",
         // هنا المحتوى الإنجليزي تم صياغته ليكون مقتضب ومباشر مثلما جاء في الـ PDF
-        aboutText: `<p>Wise Pillar is a trusted leader in accounting, auditing, tax, and advisory services across the Middle East. We empower businesses with reliable financial and advisory solutions that support sustainable growth and ensure compliance.</p>`,
+        aboutText: `<p>${_companyEn} is a trusted leader in accounting, auditing, tax, and advisory services across the Middle East. We empower businesses with reliable financial and advisory solutions that support sustainable growth and ensure compliance.</p>`,
         servicesTitle: "Our Services",
         s1Title: "Audit & Assurance",
         s1Desc: "Independent audit and assurance services that enhance financial credibility and ensure regulatory compliance.",
